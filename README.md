@@ -215,6 +215,13 @@ Midnight allows applications to keep confidential data private while still provi
 
 ---
 
+# 📜 Smart Contract
+
+**Deployed Compact Contract Address:**
+`843ef1842ecc4f67f6d4a1a5371f94a610e529ae8d3e9e211fa6b6e1c21506ef`
+
+---
+
 # 📸 Screenshots
 
 The repository includes screenshots of:
